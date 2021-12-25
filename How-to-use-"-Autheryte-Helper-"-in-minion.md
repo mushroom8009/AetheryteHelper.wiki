@@ -1,3 +1,7 @@
+There is something I want to tell you first.<br>
+I made this wiki in a hurry, so the wording may be a little odd, but I think you get the point!<br>
+I believe in you.<br>
+<br>
 AutheryteHelper frees you from the hassles of selecting instances and server teleportation.<br>
 Currently (as of 12/25/2021), all of EW's fields are set up with instances 1 through 3.<br>
 Cities also have two instances available, but they are primarily intended for use in fields.<br>
