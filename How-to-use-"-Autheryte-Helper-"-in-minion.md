@@ -26,36 +26,24 @@ Access to the Etherite will be automatic.<br>
 If used in an area with no instances, it will automatically turn off after accessing the aetherite once.<br>
 <br>
 ### About "World Visit assist"<br>
-In front of the Etherite in Gridania, Limsa, and Uldaha, with "World Visit assist" checked<br>
-When the "World Visit assist" is checked in front of the aetheryte in Gridania, Limsa, and Uldaha, and the "Helper Enable" is turned on, the world selection screen appears.<br>
-It's not a big deal, but I don't like the time it takes to select that menu.<br>
-You can also skip the yes/no option when selecting the world to move to from the world list (select "Yes").<br>
-This will save you time before moving on.<br>
-Teleport buttons for three cities are available.<br>
-When you use this button, "World Visit assist" will be automatically checked.<br>
-However, the teleportation gil will be consumed. (minion's specifications)<br>
-Note that "option: only once" does not work when "World Visit assist" is on.<br>
-After the application is complete, "World Visit assist" will be turned off and "option: only once" will be turned on automatically.<br>
-World select is also a hassle, so I'm thinking of a specification that allows you to select your choice from a drop-down list in advance.<br>
-This is currently in the works, so please be patient.<br>
+If you turn on "helper enable" in front of the aetherite in Gridania, Rimza, or Ul'dach, it will take you to the world you are selecting from the list.<br>
+It's not a big deal, but I don't like how long it takes to select that menu.<br>
+This will save you some time before moving.<br>
+A teleport button for three cities is provided.<br>
+If you use this button, the teleport gil will be consumed. (Minion's specifications)<br>
 <br>
-In addition, I added a button for in-game text commands for "/e \<flag\>".<br>
-This is because it is intended to be used by mobhunt.<br>
-The macro is good enough, though.<br>
-If there are any other buttons you'd like to see, I can easily add them, so please let me know if you have any requests.<br>
-Ideally, I'd like to be able to save personal settings (customizable).<br>
-<br>
-I added WoLdo at the top, which was also in XIVQuickLauncher. There is no update and it is currently not available.<br>
-There is no particular meaning to this. It just lets you know where you are.<br>
+I added WoLdo to the top of the list, which was also in XIVQuickLauncher. There is no update and it is currently not available.<br>
+There is no specific meaning. However, it helps me to know where I am.<br>
 The tabs below it allow you to switch screens.<br>
-The materia refinement and equipment disassembly functions, which were made by others and were malfunctioning, have now been ported over.<br>
-This is just because I personally didn't want to have many tool screens lined up.<br>
-You can also use them while using trust, which is convenient.<br>
-The mouse-hover text is in Japanese,<br>
-I'm working on "what I want", so I want to implement what I think is good. If you have any requests, please let me know.<br>
-However, I'm also a stickler for the UI, so if it doesn't line up well, I may give up.<br>
+I ported over the materia refining and equipment disassembly functions that were malfunctioning when someone else (Rhakin) made them.<br>
+This is just because I personally didn't want to have a lot of tool screens.<br>
+It also allows you to specify the IL.<br>
+In the future, it will be possible to specify jobs and types as well.<br>
+Mouse hover text is in Japanese.<br>
+I'm working on "what I want", so I'd like to implement what I think is good. If you have any requests, please let me know.<br>
+However, I am also particular about the UI, so if it doesn't line up well, I may give up.<br>
 <br>
-If you have any problems or errors, please let me know on the console screen and I'll try to fix them.<br>
-I'm releasing it in a state where it doesn't appear in my environment.<br>
-I'm sure most of the problems are caused by compatibility with other add-ons and modules, but I'll do my best.<br>
+If there are any problems or errors, please let me know on the console screen.<br>
+I'm releasing it with no indication in my environment.<br>
+I think most of the problems are due to compatibility with other add-ons and modules, but I will do my best.<br>
 Have a nice trip!
