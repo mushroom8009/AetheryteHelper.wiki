@@ -17,17 +17,13 @@ The following is the list.<br>
 ## Operation Method<br>
 ### Moving Instances<br>
 Go to the front of the aetherite.<br>
-If you check the "Helper Enable" checkbox, you will hear a series of aetherite access sounds.<br>
-This happens because the instance selection screen is repeatedly displayed and canceled, but the operation is normal.<br>
+When the "Helper Enable" checkbox is checked, you will hear a series of aetherite access sounds.<br>
+This is caused by the repeated display and release of the instance selection screen, but the operation is normal.<br>
 At this time, you can move to the specified instance by clicking on one of the "ins1", "ins2", "ins3", or "free" buttons.<br>
-You may need to hit these buttons repeatedly depending on the congestion.<br>
+Depending on the congestion, you may need to hit these buttons repeatedly.<br>
 <br>
-The "option: only once" is on by default.<br>
-You can basically leave it as it is.<br>
-Access to the aetherite is automatic, but this is to prevent repeated instance moves by automatically accessing the aetherite again after an instance move.<br>
-This is to prevent repeated instance moves.<br>
-If the target is removed, "Helper Enable" will be turned off.<br>
-If you use it in an area without instances, it will automatically turn off after accessing the aetherite once.<br>
+Access to the Etherite will be automatic.<br>
+If used in an area with no instances, it will automatically turn off after accessing the aetherite once.<br>
 <br>
 ### About "World Visit assist"<br>
 In front of the Etherite in Gridania, Limsa, and Uldaha, with "World Visit assist" checked<br>
