@@ -35,7 +35,7 @@ If you use this button, the teleport gil will be consumed. (Minion's specificati
 I added WoLdo to the top of the list, which was also in XIVQuickLauncher. There is no update and it is currently not available.<br>
 There is no specific meaning. However, it helps me to know where I am.<br>
 The tabs below it allow you to switch screens.<br>
-I ported over the materia refining and equipment disassembly functions that were malfunctioning when someone else (Rhakin) made them.<br>
+I ported over the materia extract and desynthesis functions that were malfunctioning when someone else (Rhakin) made them.<br>
 This is just because I personally didn't want to have a lot of tool screens.<br>
 It also allows you to specify the IL.<br>
 In the future, it will be possible to specify jobs and types as well.<br>
