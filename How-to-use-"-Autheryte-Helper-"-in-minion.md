@@ -1,3 +1,7 @@
+[How to use (youtube)](https://youtu.be/mEjWnAR3Ht0)<br>
+[new features to main tool (youtube)](https://youtu.be/Q5BXGo9t4jc)<br>
+[sub tool (youtube)](https://youtu.be/0DerL9EFZxw)<br>
+
 There is something I want to tell you first.<br>
 I made this wiki in a hurry, so the wording may be a little odd, but I think you get the point!<br>
 I believe in you.<br>
