@@ -4,4 +4,6 @@ Welcome to the AutheryteHelper wiki!<br>
 
 ### ・[How to use this module](https://github.com/mushroom8009/AutheryteHelper/wiki/How-to-use-%22-Autheryte-Helper-%22-in-minion)<br>
 
+### ・[QoLBar Button share](https://github.com/mushroom8009/AetheryteHelper/wiki/QoLBar-(XIVQuickLauncher-Plugin)-button)
+
 
