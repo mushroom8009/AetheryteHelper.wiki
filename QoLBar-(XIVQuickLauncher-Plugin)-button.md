@@ -1,4 +1,9 @@
 AH has a text command.
 A button to use it in QoLBar (XIVQuickLauncher Plugin)
 
+
+AHにはテキストコマンドがいくつか実装されていますが、それを実行するための
+XIVQuickLauncherのプラグインQoLBar用のボタンです。
+
+
 `H4sIAAAAAAAACqXSQWvCMBQH8K8S3vMYahJT7XKzIopMBhvYw/BQbNCAibKqMMTvvtfDpIw6hBwCef+8/BJCrtA7fR8tGLDAoVZgrveEKg6BJsZIqRDHc6pPYCQ1voL57OwcCp0OEF2oKdpQ1LdsPPeHyjIpNWXujbaKRHAaayrfwTQVbD6OtJBxvb7x/+Ri1YaLFfMuuDg3HY4Ql3nbXeZs73xdxsJZB7z9clUZXLT90mGf91W5i4JTITTibNKGZxPmDxcb6Y4kYr5ou/mChbOPYXWmmj9h7bR5zjvMfpMn4CZ+1FWAGfy5BlzoEJWoRCYKbj8VBLxoQAMAAA==`
