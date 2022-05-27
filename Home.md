@@ -1,4 +1,4 @@
-Welcome to the AutheryteHelper wiki!<br>
+Welcome to the AetheryteHelper wiki!<br>
 <br>
 ### ・[Support & latest information](https://discord.gg/kCp95cpprd)<br>
 
